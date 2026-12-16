@@ -9,4 +9,7 @@ requirements = python3,requests,pyjnius
 orientation = portrait
 android.permissions = INTERNET,READ_SMS,READ_CONTACTS,WRITE_EXTERNAL_STORAGE
 android.archs = arm64-v8a
+android.api = 31
+android.minapi = 21
+android.build_tools_version = 31.0.0
 android.accept_sdk_license = True
